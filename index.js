@@ -1,1 +1,3 @@
 //criando...
+let nome = "Angelica";
+console.log("Olá, " + nome + "! Seja bem-vinda ao JavaScript.");
